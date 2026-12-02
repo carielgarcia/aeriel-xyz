@@ -21,7 +21,7 @@
 <meta property="og:locale:alternate" content="pt_BR">
 <meta name="theme-color" content="#1a1a1a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200"%3E%3Crect width="1200" height="1200" fill="%231a1a1a"/%3E%3Cpath fill="%23ffffff" transform="translate%28163.3 850.6%29 scale%280.7285%2C-0.7285%29" d="M-10 0 391 688H1201V517H718L747 428H1134V266H799L829 171H1209V0H634L607 91H291L243 0ZM381 262H557L522 387Q519 397 516.0 409.5Q513 422 510.0 435.5Q507 449 504.5 462.5Q502 476 500 486H492Q489 478 484.0 466.0Q479 454 472.5 441.0Q466 428 459.5 414.0Q453 400 446 387Z"/%3E%3C/svg%3E">
-<script src="/js/landing.js?v=e83a602bd6"></script>
+<script src="/js/landing.js?v=0bc0d2f750"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Big+Shoulders+Display:wght@800&family=DM+Mono:wght@400;500&display=swap">
@@ -82,9 +82,11 @@ header{padding-block:var(--space-16) var(--space-12)}
 
 /* footer */
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:var(--space-6);padding-block:var(--space-8) var(--space-12);border-top:1px solid var(--line-subtle)}
-.socials{display:flex;flex-direction:column;gap:var(--space-2)}
+.socials{display:flex;flex-direction:column;gap:var(--space-3)}
 .clink{color:var(--ink);font:800 18px/1.2 var(--font-sans);letter-spacing:-.01em;text-decoration:none;border-bottom:2px solid transparent;align-self:flex-start;transition:border-color 120ms linear}
 .clink:hover{border-color:var(--pink)}
+.flink{color:var(--ink-muted);text-decoration:none;align-self:flex-start;border-bottom:2px solid transparent;transition:color 120ms linear,border-color 120ms linear}
+.flink:hover{color:var(--ink);border-color:var(--pink)}
 .net{color:var(--ink-muted)}
 .net svg{display:block;height:28px;width:auto;fill:currentColor}
 .net:hover{color:var(--ink)}
@@ -129,6 +131,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:fle
 <footer>
 <div class="socials">
 <a class="clink" href="https://www.instagram.com/aeriel.io/" rel="me noopener" target="_blank">Instagram @aeriel.io ↗</a>
+<a class="flink label" href="/AI_use/"><span lang="en">[ AI use ]</span><span lang="es">[ Uso de IA ]</span><span lang="pt">[ Uso de IA ]</span></a>
 </div>
 <a class="net" href="https://aeriel.net" title="aeriel.net" data-aria-en="aeriel.net, music and club culture" data-aria-es="aeriel.net, música y cultura de club" data-aria-pt="aeriel.net, música e cultura de clube" aria-label="aeriel.net, music and club culture"><svg viewBox="216 332 552 416" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M761 742 L484 742 L483 652 L357 652 L316 742 L223 742 L222 739 L414 338 L757 338 L756 412 L570 413 L570 498 L746 499 L745 568 L570 568 L570 666 L761 666 Z M484 585 L484 413 L464 412 L386 585 Z"/></svg></a>
 </footer>

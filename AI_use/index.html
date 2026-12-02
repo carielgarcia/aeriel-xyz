@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en"
+ data-title-en="ÆRIEL · AI use" data-title-es="ÆRIEL · Uso de IA" data-title-pt="ÆRIEL · Uso de IA"
+ data-desc-en="How ÆRIEL uses generative AI tools: as infrastructure only, never in artistic, creative, intellectual or political decisions."
+ data-desc-es="Cómo ÆRIEL usa herramientas de IA generativa: solo como infraestructura, nunca en decisiones artísticas, creativas, intelectuales o políticas."
+ data-desc-pt="Como ÆRIEL usa ferramentas de IA generativa: apenas como infraestrutura, nunca em decisões artísticas, criativas, intelectuais ou políticas.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ÆRIEL · AI use</title>
+<meta name="description" content="How ÆRIEL uses generative AI tools: as infrastructure only, never in artistic, creative, intellectual or political decisions.">
+<meta property="og:title" content="ÆRIEL · AI use">
+<meta property="og:description" content="How ÆRIEL uses generative AI tools: as infrastructure only, never in artistic, creative, intellectual or political decisions.">
+<meta property="og:url" content="https://aeriel.xyz/AI_use/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://aeriel.xyz/og-ae.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ÆRIEL wide Æ mark">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://aeriel.xyz/og-ae.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_CL">
+<meta property="og:locale:alternate" content="pt_BR">
+<link rel="canonical" href="https://aeriel.xyz/AI_use/">
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200"%3E%3Crect width="1200" height="1200" fill="%231a1a1a"/%3E%3Cpath fill="%23ffffff" transform="translate%28163.3 850.6%29 scale%280.7285%2C-0.7285%29" d="M-10 0 391 688H1201V517H718L747 428H1134V266H799L829 171H1209V0H634L607 91H291L243 0ZM381 262H557L522 387Q519 397 516.0 409.5Q513 422 510.0 435.5Q507 449 504.5 462.5Q502 476 500 486H492Q489 478 484.0 466.0Q479 454 472.5 441.0Q466 428 459.5 414.0Q453 400 446 387Z"/%3E%3C/svg%3E">
+<script src="/js/landing.js?v=0bc0d2f750"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Big+Shoulders+Display:wght@800&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* ÆRIEL IO design system tokens. Night is the default ground, Paper the alternate. */
+:root{
+--surface-100:#1a1a1a;--surface-200:#262626;--surface-300:#333333;--line:#767676;--line-subtle:#3a3a3a;--ink:#ffffff;--ink-muted:#b8b8b8;
+--pink:#f5386c;--on-pink:#1a1a1a;--pink-text:#ff5c88;--gold-text:#c2a170;--focus:#f5e12e;
+--font-sans:"Archivo","Helvetica Neue",Arial,sans-serif;--font-condensed:"Big Shoulders Display","Archivo Narrow",Impact,sans-serif;--font-mono:"DM Mono",ui-monospace,Menlo,monospace;
+--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;--space-8:32px;--space-12:48px;--space-16:64px;
+--radius-none:0;
+color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--surface-100:#f8f1dc;--surface-200:#ffffff;--surface-300:#ece3c6;--line:#1a1a1a;--line-subtle:#d9cfae;--ink:#1a1a1a;--ink-muted:#4a4a4a;--pink-text:#c4123f;--gold-text:#7a5f2a;--focus:#1a1a1a;color-scheme:light}}
+:root[data-theme="light"]{--surface-100:#f8f1dc;--surface-200:#ffffff;--surface-300:#ece3c6;--line:#1a1a1a;--line-subtle:#d9cfae;--ink:#1a1a1a;--ink-muted:#4a4a4a;--pink-text:#c4123f;--gold-text:#7a5f2a;--focus:#1a1a1a;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface-100);color:var(--ink);font:400 16px/24px var(--font-sans);padding-left:max(var(--space-4),env(safe-area-inset-left,0px));padding-right:max(var(--space-4),env(safe-area-inset-right,0px))}
+@media (min-width:1100px){body{padding-inline:var(--space-16)}}
+a{color:var(--pink-text)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{max-width:1320px;margin:0 auto}
+.label{font:500 11px/14px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;margin:0}
+.ae-wide{font-stretch:125%;font-variation-settings:"wdth" 125}
+html[lang="en"] body [lang]:not([lang="en"]),html[lang="es"] body [lang]:not([lang="es"]),html[lang="pt"] body [lang]:not([lang="pt"]){display:none!important}
+
+/* bar: same as the landing page */
+nav{display:flex;justify-content:space-between;align-items:center;gap:var(--space-4);padding-block:var(--space-4);border-bottom:1px solid var(--line-subtle)}
+.home{font:900 22px/1 var(--font-sans);letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.navr{display:flex;gap:var(--space-3);align-items:center}
+.langs{display:flex}
+.langs button,#theme{font:500 11px/14px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;padding:var(--space-2) var(--space-3);border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:var(--radius-none);cursor:pointer;transition:background-color 120ms linear,color 120ms linear}
+.langs button+button{border-left:0}
+.langs button[aria-pressed="true"]{background:var(--ink);color:var(--surface-100)}
+.langs button:hover,#theme:hover{background:var(--surface-300)}
+.langs button[aria-pressed="true"]:hover{background:var(--ink)}
+
+/* intro */
+header{padding-block:var(--space-16) var(--space-12);border-bottom:1px solid var(--line-subtle)}
+.kicker{color:var(--gold-text)}
+.poster{font:800 clamp(64px,13vw,168px)/.86 var(--font-condensed);letter-spacing:.5px;text-transform:uppercase;margin:var(--space-6) 0 var(--space-8)}
+.lede{font:400 clamp(18px,2vw,22px)/1.5 var(--font-sans);max-width:58ch;margin:0}
+
+/* the sections: a number in film-data type, then the text column */
+.item{display:grid;grid-template-columns:minmax(96px,1fr) 3fr;gap:var(--space-8);padding-block:var(--space-12);border-bottom:1px solid var(--line-subtle)}
+.num{font:400 12px/16px var(--font-mono);letter-spacing:.08em;color:var(--gold-text);margin:0;padding-top:var(--space-2)}
+.item h2{font:800 clamp(28px,3.4vw,40px)/1 var(--font-sans);letter-spacing:-.5px;margin:0 0 var(--space-6);text-wrap:balance}
+.item p:not(.label){font:400 18px/28px var(--font-sans);max-width:64ch;margin:0 0 var(--space-4)}
+.item p:not(.label):last-child{margin-bottom:0}
+@media (max-width:760px){.item{grid-template-columns:1fr;gap:var(--space-3);padding-block:var(--space-8)}.item p:not(.label){font-size:17px;line-height:26px}}
+
+/* prototypes: two notes on a raised panel, hard corners */
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-6);margin-top:var(--space-6);align-items:start}
+@media (max-width:900px){.notes{grid-template-columns:1fr}}
+.note{background:var(--surface-200);border:2px solid var(--line);border-radius:var(--radius-none);padding:var(--space-6)}
+.note .label{color:var(--ink-muted);margin-bottom:var(--space-3)}
+.note h3{font:800 28px/1 var(--font-sans);letter-spacing:-.5px;margin:0 0 var(--space-4)}
+.item .note p:not(.label){font-size:16px;line-height:24px}
+
+/* contact: the one pink slab of the page */
+.slab{background:var(--pink);color:var(--on-pink);border-radius:var(--radius-none);padding:var(--space-8);margin-block:var(--space-12);display:grid;grid-template-columns:minmax(96px,1fr) 3fr;gap:var(--space-8)}
+.slab p:not(.label){font:400 clamp(18px,2vw,22px)/1.45 var(--font-sans);max-width:56ch;margin:0}
+.slab a{color:var(--on-pink);text-decoration-thickness:2px;text-underline-offset:3px;font-weight:700}
+.slab a:hover{text-decoration-thickness:4px}
+.slab a:focus-visible{outline-color:var(--on-pink)}
+@media (max-width:760px){.slab{grid-template-columns:1fr;gap:var(--space-3);padding:var(--space-6)}}
+
+.back{margin:0 0 var(--space-16)}
+.btn{display:inline-block;font:500 11px/14px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;padding:var(--space-3) var(--space-4);border:2px solid var(--ink);color:var(--ink);text-decoration:none;border-radius:var(--radius-none);transition:background-color 120ms linear}
+.btn:hover{background:var(--surface-300)}
+
+/* footer: same as the landing page */
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:var(--space-6);padding-block:var(--space-8) var(--space-12);border-top:1px solid var(--line-subtle)}
+.socials{display:flex;flex-direction:column;gap:var(--space-3)}
+.clink{color:var(--ink);font:800 18px/1.2 var(--font-sans);letter-spacing:-.01em;text-decoration:none;border-bottom:2px solid transparent;align-self:flex-start;transition:border-color 120ms linear}
+.clink:hover{border-color:var(--pink)}
+.flink{color:var(--ink-muted);text-decoration:none;align-self:flex-start;border-bottom:2px solid transparent;transition:color 120ms linear,border-color 120ms linear}
+.flink:hover,.flink[aria-current="page"]{color:var(--ink);border-color:var(--pink)}
+.net{color:var(--ink-muted)}
+.net svg{display:block;height:28px;width:auto;fill:currentColor}
+.net:hover{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav data-aria-en="Main" data-aria-es="Principal" data-aria-pt="Principal" aria-label="Main">
+<a class="home" href="/" aria-label="ÆRIEL"><span class="ae-wide">Æ</span>RIEL</a>
+<div class="navr">
+<div class="langs" role="group" data-aria-en="Language" data-aria-es="Idioma" data-aria-pt="Idioma" aria-label="Language">
+<button type="button" data-lang="en" aria-label="English">EN</button><button type="button" data-lang="es" aria-label="Español">ES</button><button type="button" data-lang="pt" aria-label="Português">PT</button>
+</div>
+<button id="theme" type="button" aria-pressed="false">Paper</button>
+</div>
+</nav>
+
+<main>
+<header>
+<p class="label kicker"><span lang="en">[ Use of generative artificial intelligence (AI) tools ]</span><span lang="es">[ Uso de herramientas de inteligencia artificial generativa (IA) ]</span><span lang="pt">[ Uso de ferramentas de inteligência artificial generativa (IA) ]</span></p>
+<h1 class="poster"><span lang="en">AI use</span><span lang="es">Uso de IA</span><span lang="pt">Uso de IA</span></h1>
+<p class="lede"><span lang="en">Across all my projects, AI tools are used exclusively as infrastructure and never replace human agency in artistic, creative, intellectual, or political decision-making. While one could argue that using AI as scaffolding or infrastructure still has concrete effects on the final product, I judge that the benefits of accelerating the development of my ideas far outweigh that influence.</span><span lang="es">En todos mis proyectos, las herramientas de IA se utilizan exclusivamente como infraestructura y jamás reemplazan la agencia humana en la toma de decisiones artísticas, creativas, intelectuales o políticas. Si bien es posible argumentar que el uso de IA como andamiaje o infraestructura aún tiene efectos concretos sobre el producto final, juzgo que los beneficios de acelerar el desarrollo de mis ideas compensan con creces esta influencia.</span><span lang="pt">Em todos os meus projetos, as ferramentas de IA são utilizadas exclusivamente como infraestrutura e jamais substituem a agência humana na tomada de decisões artísticas, criativas, intelectuais ou políticas. Embora seja possível argumentar que o uso de IA como andaime ou infraestrutura ainda tenha efeitos concretos sobre o produto final, julgo que os benefícios de acelerar o desenvolvimento das minhas ideias compensam amplamente essa influência.</span></p>
+</header>
+
+<section class="item" id="music" aria-labelledby="h-music">
+<p class="num" aria-hidden="true">01</p>
+<div>
+<h2 id="h-music"><span lang="en">Music and sets</span><span lang="es">Música y sets</span><span lang="pt">Música e sets</span></h2>
+<p lang="en">All of my sets are 100% curated, selected, and mixed by me, without recommendation algorithms or automatic synchronization systems. AI is only used to give a consistent format to the tracklists I publish with each set, so that music from different sources using different naming conventions can be presented uniformly.</p>
+<p lang="es">Todos mis sets son curados, seleccionados y mezclados al 100% por mí, sin intervención de algoritmos de recomendación ni sistemas de sincronización automática. La IA solo es utilizada para darle un formato consistente a las listas de canciones que publico con cada set, de modo que música de distintas fuentes que usa distintas nomenclaturas pueda presentarse uniformemente.</p>
+<p lang="pt">Todos os meus sets são curados, selecionados e mixados 100% por mim, sem intervenção de algoritmos de recomendação nem sistemas de sincronização automática. A IA é utilizada apenas para dar um formato consistente às listas de faixas que publico com cada set, de modo que músicas de diferentes fontes que usam nomenclaturas distintas possam ser apresentadas uniformemente.</p>
+</div>
+</section>
+
+<section class="item" id="photography" aria-labelledby="h-photography">
+<p class="num" aria-hidden="true">02</p>
+<div>
+<h2 id="h-photography"><span lang="en">Analog photography</span><span lang="es">Fotografía analógica</span><span lang="pt">Fotografia analógica</span></h2>
+<p lang="en">My photographic work is based on analog media (35mm film and Polaroids). Its material nature, in which light interacts chemically on a physical medium to produce the image, makes the objects impossible to alter with AI. Although the archive is digitized through manual scanning and cropping, as an artist I do not use generative fill, AI upscaling, or AI noise reduction. Nor do I use automated AI tagging systems. Both the curation and the taxonomy of the archive are manual.</p>
+<p lang="en">Less than 1% of scanned images receive basic cleaning adjustments through local software I developed, whose code was written by AI, generating deterministic algorithms. The reason for this decision is that classic photo editing tools are increasingly incorporating generative features. One way to protect my archive from this influence is to make sure my own editing tools are never “updated” with AI by an external company.</p>
+<p lang="es">Mi obra fotográfica está basada en soportes analógicos (en film de 35mm y polaroids). Su naturaleza material, en la que la luz interactúa químicamente en un soporte resultando en la imagen, hace que los objetos sean imposibles de alterar con IA. Aunque el archivo se digitaliza mediante escaneo y recorte manual, como artista no uso relleno generativo, reescalado (upscaling) o reducción de ruido por IA. Tampoco tengo sistemas de etiquetado automatizado mediante IA. Tanto la curaduría como la taxonomía del archivo son manuales.</p>
+<p lang="es">Menos del 1% de las imágenes escaneadas reciben ajustes básicos de limpieza mediante software local desarrollado por mí, cuyo código ha sido escrito por IA, generando algoritmos deterministas. La razón de esta decisión es que las herramientas clásicas de edición de fotografías están incorporando cada vez más herramientas generativas. Una forma de proteger mi archivo de esta influencia es asegurarme de que mis propias herramientas de edición nunca sean “actualizadas” con IA por una empresa externa.</p>
+<p lang="pt">Minha obra fotográfica é baseada em suportes analógicos (em filme 35mm e polaroids). Sua natureza material, na qual a luz interage quimicamente em um suporte resultando na imagem, torna os objetos impossíveis de alterar com IA. Embora o arquivo seja digitalizado por meio de escaneamento e recorte manual, como artista não uso preenchimento generativo, redimensionamento (upscaling) ou redução de ruído por IA. Tampouco tenho sistemas de etiquetagem automatizada por IA. Tanto a curadoria quanto a taxonomia do arquivo são manuais.</p>
+<p lang="pt">Menos de 1% das imagens escaneadas recebem ajustes básicos de limpeza por meio de software local desenvolvido por mim, cujo código foi escrito por IA, gerando algoritmos deterministas. A razão dessa decisão é que as ferramentas clássicas de edição de fotografia estão incorporando cada vez mais recursos generativos. Uma forma de proteger meu arquivo dessa influência é garantir que minhas próprias ferramentas de edição nunca sejam “atualizadas” com IA por uma empresa externa.</p>
+</div>
+</section>
+
+<section class="item" id="writing" aria-labelledby="h-writing">
+<p class="num" aria-hidden="true">03</p>
+<div>
+<h2 id="h-writing"><span lang="en">Texts and writing</span><span lang="es">Textos y escritura</span><span lang="pt">Textos e escrita</span></h2>
+<p lang="en">All texts, essays, and poems are written entirely by me at every stage. I do not use language models to generate ideas, drafts, or rewrites. The use of AI is restricted to detecting grammatical and spelling errors, which I correct manually without altering the content, rhythm, or structure of my texts.</p>
+<p lang="es">Todos los textos, ensayos y poemas son redactados íntegramente por mí en todas sus etapas. No utilizo modelos de lenguaje para generar ideas, borradores ni reescrituras. El uso de IA se restringe a la detección de errores gramaticales y ortográficos, cuya corrección hago manualmente sin alterar el contenido, el ritmo ni la estructura de mis textos.</p>
+<p lang="pt">Todos os textos, ensaios e poemas são redigidos integralmente por mim em todas as suas etapas. Não utilizo modelos de linguagem para gerar ideias, rascunhos nem reescritas. O uso de IA restringe-se à detecção de erros gramaticais e ortográficos, cuja correção faço manualmente sem alterar o conteúdo, o ritmo nem a estrutura dos meus textos.</p>
+</div>
+</section>
+
+<section class="item" id="design" aria-labelledby="h-design">
+<p class="num" aria-hidden="true">04</p>
+<div>
+<h2 id="h-design"><span lang="en">Design and visual identity</span><span lang="es">Diseño e identidad visual</span><span lang="pt">Design e identidade visual</span></h2>
+<p lang="en">The creative concept, visual architecture, typography, color palette, logos, and graphic pieces across my platforms are exclusively of my authorship. AI tools are used solely to write the code (HTML, CSS, JavaScript) that implements my prior design specifications, which I review and adjust iteratively to ensure the final result remains faithful to my vision as an artist and has minimal AI influence.</p>
+<p lang="es">El concepto creativo, la arquitectura visual, el uso de tipografías, la paleta cromática, los logotipos y las piezas gráficas de mis plataformas son de mi exclusiva autoría. Las herramientas de IA se emplean únicamente para escribir el código (HTML, CSS, JavaScript) que implementa mis especificaciones previas de diseño, el cual reviso y ajusto iterativamente para asegurar que el resultado final sea fiel a mi visión como artista y tenga el mínimo de influencia de IA.</p>
+<p lang="pt">O conceito criativo, a arquitetura visual, o uso de tipografias, a paleta cromática, os logotipos e as peças gráficas das minhas plataformas são de minha exclusiva autoria. As ferramentas de IA são empregadas unicamente para escrever o código (HTML, CSS, JavaScript) que implementa minhas especificações prévias de design, o qual reviso e ajusto iterativamente para assegurar que o resultado final seja fiel à minha visão como artista e tenha o mínimo de influência de IA.</p>
+</div>
+</section>
+
+<section class="item" id="software" aria-labelledby="h-software">
+<p class="num" aria-hidden="true">05</p>
+<div>
+<h2 id="h-software"><span lang="en">Internal software</span><span lang="es">Software de uso interno</span><span lang="pt">Software de uso interno</span></h2>
+<p lang="en">Some projects rely on unpublished software tools designed by me with AI assistance for writing their code. No creative, curatorial, or intellectual content in these projects is generated or determined by AI.</p>
+<p lang="es">Algunos proyectos se apoyan en herramientas de software no publicadas, diseñadas por mí con asistencia de IA para la escritura de su código. Ningún contenido creativo, curatorial o intelectual de estos proyectos es generado ni determinado por IA.</p>
+<p lang="pt">Alguns projetos apoiam-se em ferramentas de software não publicadas, projetadas por mim com assistência de IA para a escrita de seu código. Nenhum conteúdo criativo, curatorial ou intelectual desses projetos é gerado nem determinado por IA.</p>
+</div>
+</section>
+
+<section class="item" id="privacy" aria-labelledby="h-privacy">
+<p class="num" aria-hidden="true">06</p>
+<div>
+<h2 id="h-privacy"><span lang="en">Privacy and algorithms</span><span lang="es">Privacidad y algoritmos</span><span lang="pt">Privacidade e algoritmos</span></h2>
+<p lang="en">None of the sites or projects I have developed incorporate visitor-facing AI systems, recommendation algorithms, or behavioral profiling mechanisms.</p>
+<p lang="es">Ninguno de los sitios o proyectos que he desarrollado incorpora sistemas de IA orientados al visitante, algoritmos de recomendación ni mecanismos de perfilamiento conductual (behavioral profiling).</p>
+<p lang="pt">Nenhum dos sites ou projetos que desenvolvi incorpora sistemas de IA voltados ao visitante, algoritmos de recomendação nem mecanismos de perfilamento comportamental (behavioral profiling).</p>
+</div>
+</section>
+
+<section class="item" id="prototypes" aria-labelledby="h-prototypes">
+<p class="num" aria-hidden="true">07</p>
+<div>
+<h2 id="h-prototypes"><span lang="en">Prototypes</span><span lang="es">Prototipos</span><span lang="pt">Protótipos</span></h2>
+<p lang="en">Some projects have been prototypes that did have creative AI involvement:</p>
+<p lang="es">Algunos proyectos han sido prototipos que sí han tenido injerencia creativa de IA:</p>
+<p lang="pt">Alguns projetos foram protótipos que tiveram, sim, ingerência criativa de IA:</p>
+<div class="notes">
+<article class="note">
+<p class="label"><span lang="en">Prototype</span><span lang="es">Prototipo</span><span lang="pt">Protótipo</span></p>
+<h3>Excuse Me</h3>
+<p lang="en">The project initially emerged as a playful experiment generated entirely with AI. Once I decided to formally incorporate it into my creative ecosystem, I began rewriting all of its dialogues, characters, and quests. Although its technical architecture continues to operate under the infrastructure rules described above, the conversion process will conclude before 2027, by which time I expect 100% of the game’s story and texts to be human-authored.</p>
+<p lang="es">El proyecto surgió inicialmente como un experimento lúdico generado íntegramente con IA. Una vez que decidí incorporarlo formalmente a mi ecosistema creativo, comencé a reescribir todos sus diálogos, personajes y misiones. Aunque su arquitectura técnica sigue operando bajo las reglas de infraestructura descritas arriba, el proceso de conversión culminará antes de 2027, fecha en la que espero que el 100% de la historia y los textos del juego serán de autoría humana.</p>
+<p lang="pt">O projeto surgiu inicialmente como um experimento lúdico gerado integralmente com IA. Assim que decidi incorporá-lo formalmente ao meu ecossistema criativo, comecei a reescrever todos os seus diálogos, personagens e missões. Embora sua arquitetura técnica continue operando sob as regras de infraestrutura descritas acima, o processo de conversão terminará antes de 2027, data em que espero que 100% da história e dos textos do jogo sejam de autoria humana.</p>
+</article>
+<article class="note">
+<p class="label"><span lang="en">Prototype</span><span lang="es">Prototipo</span><span lang="pt">Protótipo</span></p>
+<h3>Machiavell</h3>
+<p lang="en">In a preliminary stage I used AI as a reference tool to understand Dungeons &amp; Dragons mechanics before conceiving my character and their story. Although I wrote nearly 300 pages without AI assistance, I later turned to Claude to verify the coherence of my narrative world with the game’s rules. The AI model tried to introduce magical and narrative elements that diluted my own voice and toned the story down into an average fantasy tale. Upon realizing that subordinating the story to that verification was counterproductive to the story I wanted to tell, I removed all of its suggestions. Every published chapter is 100% free of AI-generated or AI-suggested material, and the development and continuity of the work proceed today without language model intervention. As a result, I have strayed quite far from the Dungeons &amp; Dragons model, but who cares?</p>
+<p lang="es">En una etapa preliminar utilicé IA como herramienta de consulta para comprender las mecánicas de Dungeons &amp; Dragons antes de concebir a mi personaje y su historia. Si bien escribí cerca de 300 páginas sin asistencia de IA, recurrí posteriormente a Claude para verificar la coherencia de mi mundo narrativo con las reglas del juego. El modelo de IA quiso introducir elementos mágicos y narrativos que diluían mi propia voz y hacían que la historia se morigerara a una historia de fantasía promedio. Al advertir que subordinar el relato a esa verificación resultaba contraproducente para la historia que quería contar, eliminé todas las sugerencias. Cada capítulo publicado está 100% libre de material generado o sugerido por IA, y el desarrollo y la continuidad de la obra avanzan hoy sin intervención de modelos de lenguaje. Como consecuencia, me he desviado bastante del modelo de Dungeons and Dragons, pero ¿a quién le importa?.</p>
+<p lang="pt">Em uma etapa preliminar utilizei IA como ferramenta de consulta para compreender as mecânicas de Dungeons &amp; Dragons antes de conceber meu personagem e sua história. Embora eu tenha escrito cerca de 300 páginas sem assistência de IA, recorri posteriormente ao Claude para verificar a coerência do meu mundo narrativo com as regras do jogo. O modelo de IA quis introduzir elementos mágicos e narrativos que diluíam minha própria voz e faziam com que a história se moderasse para uma história de fantasia comum. Ao perceber que subordinar o relato a essa verificação resultava contraproducente para a história que eu queria contar, eliminei todas as sugestões. Cada capítulo publicado está 100% livre de material gerado ou sugerido por IA, e o desenvolvimento e a continuidade da obra avançam hoje sem intervenção de modelos de linguagem. Como consequência, desviei-me bastante do modelo de Dungeons and Dragons, mas quem se importa?</p>
+</article>
+</div>
+</div>
+</section>
+
+<aside class="slab" aria-labelledby="h-contact">
+<p class="label" id="h-contact"><span lang="en">[ Contact ]</span><span lang="es">[ Contacto ]</span><span lang="pt">[ Contato ]</span></p>
+<p lang="en">If you have any questions, comments, or inquiries about my use of artificial intelligence, do not hesitate to write to me using <a href="https://www.aeriel.net/message">the contact form</a>.</p>
+<p lang="es">Si tienes cualquier duda, comentario o consulta sobre mi uso de inteligencia artificial, no dudes en escribirme usando <a href="https://www.aeriel.net/mensaje">el formulario de contacto</a>.</p>
+<p lang="pt">Se você tiver qualquer dúvida, comentário ou consulta sobre meu uso de inteligência artificial, não hesite em escrever para mim usando <a href="https://www.aeriel.net/message">o formulário de contato</a>.</p>
+</aside>
+
+<p class="back"><a class="btn" href="/"><span lang="en">← Back to ÆRIEL</span><span lang="es">← Volver a ÆRIEL</span><span lang="pt">← Voltar para ÆRIEL</span></a></p>
+</main>
+
+<footer>
+<div class="socials">
+<a class="clink" href="https://www.instagram.com/aeriel.io/" rel="me noopener" target="_blank">Instagram @aeriel.io ↗</a>
+<a class="flink label" href="/AI_use/" aria-current="page"><span lang="en">[ AI use ]</span><span lang="es">[ Uso de IA ]</span><span lang="pt">[ Uso de IA ]</span></a>
+</div>
+<a class="net" href="https://aeriel.net" title="aeriel.net" data-aria-en="aeriel.net, music and club culture" data-aria-es="aeriel.net, música y cultura de club" data-aria-pt="aeriel.net, música e cultura de clube" aria-label="aeriel.net, music and club culture"><svg viewBox="216 332 552 416" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M761 742 L484 742 L483 652 L357 652 L316 742 L223 742 L222 739 L414 338 L757 338 L756 412 L570 413 L570 498 L746 499 L745 568 L570 568 L570 666 L761 666 Z M484 585 L484 413 L464 412 L386 585 Z"/></svg></a>
+</footer>
+
+</div>
+</body>
+</html>

@@ -30,10 +30,12 @@
   var THEME = { paper: { en: 'Paper', es: 'Papel', pt: 'Papel' }, night: { en: 'Night', es: 'Noche', pt: 'Noite' } };
 
   function isLight() { var t = root.getAttribute('data-theme'); return t ? t === 'light' : matchMedia('(prefers-color-scheme: light)').matches; }
+  /* A page other than the menu names itself on <html>: data-title-en, data-desc-en, and so on. */
+  function own(kind, lang, fallback) { return root.getAttribute('data-' + kind + '-' + lang) || fallback[lang]; }
   function sync() {
     var lang = root.lang;
-    document.title = TITLE[lang];
-    var d = document.querySelector('meta[name=description]'); if (d) d.setAttribute('content', DESC[lang]);
+    document.title = own('title', lang, TITLE);
+    var d = document.querySelector('meta[name=description]'); if (d) d.setAttribute('content', own('desc', lang, DESC));
     document.querySelectorAll('[data-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
     document.querySelectorAll('[data-aria-' + lang + ']').forEach(function (el) { el.setAttribute('aria-label', el.getAttribute('data-aria-' + lang)); });
     var tb = document.getElementById('theme');
